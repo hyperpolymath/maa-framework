@@ -25,6 +25,7 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 
 ### CI
 
+- Point reusable workflows at metadatastician/standards (#259) (5efd7cd)
 - Re-pin codeql-action to the true v4.38.0 commit (#224) (a330c21)
 - Standardise the wrapper caller id to the canonical `hypatia` (#182) (0cd1756)
 - Gate the dispatch on FARM_DISPATCH_TOKEN being present (#178) (97ca1cb)
@@ -133,6 +134,12 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 
 ### Dependencies
 
+- Bump the github-actions group with 2 updates (#264) (80e182c)
+- Bump the github-actions group with 2 updates (#261) (163f8f4)
+- Bump the github-actions group with 2 updates (#256) (9f7103d)
+- Bump the github-actions group with 2 updates (#255) (66decd1)
+- Bump hyperpolymath/smtp-notify-action from 0.5.0 to 0.5.1 in the github-actions group (#254) (09b5477)
+- Bump the github-actions group with 2 updates (#253) (8f0711f)
 - Bump the github-actions group with 2 updates (#247) (c72fe1a)
 - Bump the github-actions group with 2 updates (#245) (db2bba6)
 - Bump hyperpolymath/smtp-notify-action from 0.3.0 to 0.5.0 in the github-actions group (#239) (fdf162f)
@@ -616,6 +623,8 @@ Co-authored-by: Jonathan D.A. Jewell <6759885+hyperpolymath@users.noreply.github
 
 ### Documentation
 
+- Uuid follows the GitHub path; qualify the prefixed-name case (#258) (eaa5eed)
+- Uuid follows the forge path, it is not immortal (#257) (314750d)
 - Record the runner runs of both proof gates (58e98dd)
 - Remove a token prefix that should not have been recorded (ab53573)
 - Record measured state of play, for humans and for machines (#148) (de054c2)
@@ -636,6 +645,7 @@ Co-authored-by: Jonathan D.A. Jewell <6759885+hyperpolymath@users.noreply.github
 
 ### Fixed
 
+- Run Agda with --without-K --cubical-compatible (#260) (4f22a10)
 - One .gitattributes pattern per line, not two (e51ae7c)
 - Break infinite changelog-regenerate loop (#221) (ad34228)
 - Codeql-action v4.38.1 -> v4.38.0 SHA pin + dependabot hold (estate-wide startup_failure) (#198) (918f434)

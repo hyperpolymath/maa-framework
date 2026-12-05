@@ -623,6 +623,7 @@ Co-authored-by: Jonathan D.A. Jewell <6759885+hyperpolymath@users.noreply.github
 
 ### Documentation
 
+- Point ReScript guidance to AffineScript (#263) (17569f6)
 - Uuid follows the GitHub path; qualify the prefixed-name case (#258) (eaa5eed)
 - Uuid follows the forge path, it is not immortal (#257) (314750d)
 - Record the runner runs of both proof gates (58e98dd)

@@ -135,6 +135,7 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 
 ### Dependencies
 
+- Bump the github-actions group with 3 updates (#268) (e274bcb)
 - Bump the github-actions group with 2 updates (#264) (80e182c)
 - Bump the github-actions group with 2 updates (#261) (163f8f4)
 - Bump the github-actions group with 2 updates (#256) (9f7103d)

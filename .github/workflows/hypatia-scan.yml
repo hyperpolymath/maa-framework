@@ -20,4 +20,4 @@ permissions:
 
 jobs:
   hypatia:
-    uses: metadatastician/standards/.github/workflows/hypatia-scan-reusable.yml@ba640e9a57f22608710ffecdca282074eac55a0b
+    uses: metadatastician/standards/.github/workflows/hypatia-scan-reusable.yml@4fb583bb942612809c1db3b050d90b1aec7dff19

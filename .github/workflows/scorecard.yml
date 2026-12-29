@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   scorecard:
-    uses: metadatastician/standards/.github/workflows/scorecard-reusable.yml@ba640e9a57f22608710ffecdca282074eac55a0b
+    uses: metadatastician/standards/.github/workflows/scorecard-reusable.yml@4fb583bb942612809c1db3b050d90b1aec7dff19
     permissions:
       # actions: read is repeated here because this job-level block
       # replaces the workflow-level one, and the callee requests it.

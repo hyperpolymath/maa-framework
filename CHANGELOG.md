@@ -135,6 +135,7 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 
 ### Dependencies
 
+- Bump peter-evans/repository-dispatch from 4.0.1 to 4.0.2 in the github-actions group (#276) (054bc51)
 - Bump the github-actions group with 2 updates (#273) (7d0805c)
 - Bump the github-actions group with 2 updates (#270) (555fbf2)
 - Bump the github-actions group with 3 updates (#268) (e274bcb)

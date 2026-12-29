@@ -15,7 +15,10 @@ permissions:
 
 jobs:
   mirror:
-    uses: metadatastician/standards/.github/workflows/mirror-reusable.yml@75bd5994470661a099df562d6d5ad2fe744dbd66
+    # Switched off on purpose: this job pushes the code to other hosting sites.
+    # To turn it on, remove the next line.
+    if: false
+    uses: metadatastician/standards/.github/workflows/mirror-reusable.yml@4fb583bb942612809c1db3b050d90b1aec7dff19
     # Explicit secrets map, not `secrets: inherit` (Hypatia WH008, Sonar
     # S7635): the callee (standards@75bd599) declares exactly these seven,
     # all optional.

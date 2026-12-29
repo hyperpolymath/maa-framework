@@ -36,7 +36,7 @@ jobs:
     # runtime (not from the pinned SHA), so cliff.toml fixes propagate to
     # this caller immediately without a SHA bump — only changes to the
     # reusable workflow YAML itself require re-pinning here.
-    uses: metadatastician/standards/.github/workflows/changelog-reusable.yml@ba640e9a57f22608710ffecdca282074eac55a0b
+    uses: metadatastician/standards/.github/workflows/changelog-reusable.yml@4fb583bb942612809c1db3b050d90b1aec7dff19
     with:
       mode: pr-back
     # Loop-prevention defense-in-depth (maa-framework#219 / standards#988):
